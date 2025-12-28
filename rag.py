@@ -11,7 +11,7 @@ from langchain_ollama import ChatOllama
 import faiss
 
 
-# Ensure the vector_db folder exists
+# Ensure the vector_db folder exist
 VECTOR_DB_FOLDER = "vector_db"
 os.makedirs(VECTOR_DB_FOLDER, exist_ok=True)
 

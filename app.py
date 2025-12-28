@@ -67,7 +67,7 @@ if selected_vector_db == "Upload New Document":
         with open(temp_path, "wb") as f:
             f.write(document_binary)
 
-        # Display PDF in the sidebar (show all pages)
+    
         display_pdf_in_sidebar(temp_path, uploaded_file.name.split('.')[0])
 
         # PDF processing button

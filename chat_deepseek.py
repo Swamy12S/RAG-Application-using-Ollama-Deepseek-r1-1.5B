@@ -65,7 +65,7 @@ if submit and text:
 
         st.session_state['chat_history'].append({'user': text, 'assistant': response})
 
-        # st.write("response: ", response)
+    
 
         # st.write(st.session_state['chat_history'])
 

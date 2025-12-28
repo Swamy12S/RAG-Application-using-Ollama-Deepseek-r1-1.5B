@@ -9,7 +9,7 @@ app.secret_key = "your_secret_key"  # Needed for session storage
 def generate_response(user_input):
     model = ChatOllama(model="deepseek-r1:1.5b", base_url="http://localhost:11434/")
     response = model.invoke(user_input)
-    return markdown.markdown(response.content)  # Converts response to HTML
+    return markdown.markdown(response.content)  
 
 @app.route("/", methods=["GET", "POST"])
 def chat():

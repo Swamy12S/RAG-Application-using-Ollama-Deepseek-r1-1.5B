@@ -31,7 +31,7 @@ def get_markdown_splits(markdown_content):
     markdown_splitter = MarkdownHeaderTextSplitter(headers_to_split_on, strip_headers=False)
     return markdown_splitter.split_text(markdown_content)
 
-# Embedding and vector store setup
+# Embedding and vector store setu
 def setup_vector_store(chunks):
     embeddings = OllamaEmbeddings(model='nomic-embed-text', base_url="http://localhost:11434")
     single_vector = embeddings.embed_query("this is some text data")
